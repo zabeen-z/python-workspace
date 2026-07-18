@@ -1,0 +1,4 @@
+# dicitionary and sets are also collections these are also used to store data in python
+#dictionary in python is key value pairs like (if u want to store the names of students,marks)
+# so u can mark their names with their marks
+#you can store many pair of marks,names in dictionary

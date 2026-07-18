@@ -1,0 +1,16 @@
+class Employee:
+    
+    language= "py"  # This is a class attribute
+    salary = 1200000 
+
+    def __init__(self,name,salary,language):
+     self.name=name 
+     self.salary=salary
+     self.language=language
+    print("i am creating object")
+
+zabeen = Employee("zabeen",1300000,"python")
+print(zabeen.name,zabeen.salary,zabeen.language)
+
+
+

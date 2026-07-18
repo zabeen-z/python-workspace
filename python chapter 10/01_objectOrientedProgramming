@@ -1,0 +1,21 @@
+#mostly we have two types of approches 1)Function oriented 2)object oriented 
+'''
+object oriented : solving a problem by creating object is one of the most popular approach
+in programming. this is called object-oriented programming
+
+this concept focuses on using reusable code(Dry principle) dry = do not repeat repeat the same thing
+
+in object oriented programing we deal with classes and objects 
+'''
+'''
+class:
+A class is a blue print for creating the object
+
+number of objects can make from a class
+'''
+'''
+think there is a blank from of filling for iit and jee exam u filled it now 
+and the form is yoours the blank form is a class after filling it it became object
+'''
+
+

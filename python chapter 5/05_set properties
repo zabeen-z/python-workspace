@@ -1,0 +1,5 @@
+#PROPERTIES OF SET
+#sets are unordered - canot access elements by index
+#there is no way to change items in set
+#sets cannot contain duplicate values
+#a set is a collection of well define object

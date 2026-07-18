@@ -1,0 +1,37 @@
+age = int(input("enter your age:"))
+
+# #if statment 1
+# if(a%2==0):
+#     print("a is even")
+# #end of if statment 1
+
+#     #if statment 2
+# if(a>=18):
+#     print("you are above the age of concent")    
+#     #end of if statment 2
+    
+
+# if(a<0):
+#     print("you are entering an invalid age")  #their can be any number of elif statments
+#                                              # python programing is case sensitive
+
+# if(a==0):
+#   print("you are entering 0 which is not valid")
+
+# else:
+#     print("you are below the age of consent ")
+
+# print("End of program")   #👉 Age of consent = the age at which a person is considered 
+                          # legally allowed to make certain decisions
+
+
+
+if age >= 18:
+    print("You can vote")
+
+if age >= 21:
+    print("You can drink in some countries")
+
+if age >= 60:
+    print("You are a senior citizen")
+

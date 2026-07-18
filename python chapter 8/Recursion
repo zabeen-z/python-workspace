@@ -1,0 +1,27 @@
+#recursion is a function which calls itself
+#it is used to directly use a mathematical formula as function
+
+
+# factorial(1)=1
+# factorial(2)= 2 X 1
+# factorial(3)= 3 X 2 X 1
+# factorial(5)= 5 X 4 X 3 X 2 X 1
+
+# factorial(n) = n X n-1........3 X 2 X 1 # "u can also write as given in the down line.
+ 
+#  factorial(n)= n * factorial(n-1)#formula we use this formula to get the factorial of any
+#  number
+
+
+def factorial(n):
+    if(n==1 or n==0): #it is the rule that if n==1 or n==0 return 1
+        return 1
+    return n* factorial(n-1)
+
+
+n= int(input("Enter the number:"))
+print(f"The factorial of the number is:{factorial(n)}")
+#the programer need to be extremely carful while working with recursion to ensure
+# that the function doesn't infinitely keep calling itself.
+
+#recursion is sometimes the most direct way to code the algorithm

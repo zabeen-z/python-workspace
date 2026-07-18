@@ -1,0 +1,11 @@
+#there are two types of functions:1)built in function : already present in program
+#      2)user define functions : Defined by the user
+'''
+example of built in function: len(),print(),range()etc
+
+the func1() function it is defined by the user 
+'''
+                            
+'''
+FUNCTION WITH ARGUMENTS
+'''

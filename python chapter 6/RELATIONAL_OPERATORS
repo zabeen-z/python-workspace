@@ -1,0 +1,11 @@
+#Relational operators are used to evaluate conditions  inside the if statment
+#examples are:
+# ==;equals
+# >=;greator than equals
+# <=;less than equals
+#these are also called comparison operator
+
+#LOGICAL OPERATORS
+# AND = true if both conditions are true
+# OR  = true if atleast one condition is true
+# NOT = IT INVERTS 

@@ -1,0 +1,11 @@
+'''
+r - open for reading
+w - open for writing
+a - open for append (adding some thing at the end)  example go to 08_file
+
++ - open for update
+'rb'-will open for read in binary mode
+'rt' will open for rEAD TEXT FILE(default mode)
+
+
+'''

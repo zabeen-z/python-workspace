@@ -1,0 +1,22 @@
+# if ,else  and elif are multi-way decision taken by our program due to certain decesions 
+# in our code
+
+a = int(input("enter your age:"))
+#if elif else ladder
+
+if(a>18):
+    print("you are above the age of consent")
+    print("good for you")
+
+elif(a<0):
+    print("you are entering an invalid age")    
+
+elif(a==0):
+  print("you are entering 0 which is not valid")
+
+else:
+    print("you are below the age of consent ")
+
+print("End of program")   #👉 Age of consent = the age at which a person is considered 
+                          # legally allowed to make certain decisio
+

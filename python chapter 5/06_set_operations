@@ -1,0 +1,38 @@
+s={1,8,5,0,34}
+#len-to return length
+len(s)
+print(len(s))
+
+#.remove-to remove a specific value
+(s.remove(8))
+print(s)
+#pop to return poped value from set
+s.pop()
+print(s.pop())
+#clear
+s.clear
+print(s.clear)
+
+#union combaine two sets
+a={14,26}
+b={38,45}
+print(a.union(b))
+#intersection
+a = {1, 2}
+b = {2, 3}
+print(a.intersection(b))   # {2}
+#difference
+a = {1, 2, 3}
+b = {2, 3}
+print(a.difference(b))   # {1}
+
+#subset
+# subset means any set will be a subet when its elements are already in it 
+s1={1,45,78,99}
+s2={2,45,78,99,1,43}
+print( s1. issubset(s2))
+
+#issuperset
+b = {1, 2, 3}
+a = {1, 2}
+print(b.issuperset(a))   # True
